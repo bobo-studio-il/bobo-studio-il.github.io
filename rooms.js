@@ -103,9 +103,10 @@ const Rooms = K => {
           if (t > 8.5 && t < 11 && beat('tada', .08, t)) { const r = t * 61; puff(X + Math.cos(r) * .7, Y + 2.1 + Math.sin(r) * .4, 1.4, Math.cos(r) * .7, Math.sin(r) * .7 + .2, .055, .6, ['#ffffff', '#ffd866', '#ff8fb0'][Math.floor(t * 12) % 3]); } if (t > 11.4 && beat('conf', .07, t)) puff(X + Math.sin(t * 47) * 2, Y + 3.6, 1.3, Math.sin(t * 9) * .3, -1.1, .07, 2.4, ['#ffd866', '#ff8fb0', '#4a8a8a', '#ffffff'][Math.floor(t * 14) % 4], .15, 1); } }; },
   };
   make.mine = () => Film({ ...K, Y, INK, tex, paper, card, word, actor, plant, sm, mixv, pop, bump });
-  let cur = null, t0 = 0, at = 0;
-  return { Y, open: (k, t) => { cur = rooms[k] ||= make[k](); Object.values(rooms).forEach(r => r.g.visible = r === cur); if (cur.name) cur.name(K.name()); cur.reset(); t0 = t; at = 0; return cur.g.position.x; }, close: () => { if (cur) cur.g.visible = false; cur = null; }, get on() { return !!cur; }, get time() { return at; },
+  let cur = null, key = '', t0 = 0, at = 0;
+  return { Y, open: (k, t) => { cur = rooms[k] ||= make[k](); key = k[0]; Object.values(rooms).forEach(r => r.g.visible = r === cur); if (cur.name) cur.name(K.name()); cur.reset(); t0 = t; at = 0; return cur.g.position.x; }, close: () => { if (cur) cur.g.visible = false; cur = null; }, get on() { return !!cur; }, get time() { return at; },
     says: () => { let s = cur.says[0][1]; cur.says.forEach(([a, b]) => { if (at >= a) s = b; }); return typeof s === 'string' ? s : s(); },
+    line: () => key + Math.max(0, cur.says.filter(s => at >= s[0]).length - 1),
     // where the camera is: every shot drifts slowly, and lands with a small push
     view: () => { let i = 0; cur.shots.forEach((s, j) => { if (at >= s[0]) i = j; }); const s = cur.shots[i], end = i + 1 < cur.shots.length ? cur.shots[i + 1][0] : cur.L, u = sm(s[0], end, at), k = 1 + .07 * Math.exp(-(at - s[0]) * 9) * (i ? 1 : 0); return [mixv(s[1], s[4], u), mixv(s[2], s[5], u), mixv(s[3], s[6], u) * k]; },
     act: (t, f, dt) => { const n = (t - t0) % cur.L; if (n < at) cur.reset(); if (cur.cues) cur.cues.forEach(([c, s]) => { if (c > (n < at ? -1 : at) && c <= n) K.cue(s); }); at = n; cur.act(at, f, dt); } };
