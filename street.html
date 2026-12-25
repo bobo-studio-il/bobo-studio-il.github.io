@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<title>Bobo Studio | סרטוני אנימציה לעסקים</title>
+<meta name="description" content="סרטוני אנימציה קצרים לעסקים, בעברית. מוכנים לאינסטגרם, לטיקטוק וליוטיוב, בלי שתצטרכו להצטלם.">
+<meta property="og:type" content="website"><meta property="og:title" content="Bobo Studio | סרטוני אנימציה לעסקים"><meta property="og:description" content="סרטוני אנימציה קצרים לעסקים, בעברית. מוכנים לאינסטגרם, לטיקטוק וליוטיוב, בלי שתצטרכו להצטלם."><meta property="og:image" content="https://bobo-studio-il.github.io/share.jpg"><meta property="og:locale" content="he_IL"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="https://bobo-studio-il.github.io/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;800&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#1b1426;--cream:#fff4e4;--lamp:#ffd08a;--fg:var(--cream);--on:var(--ink);--line:var(--lamp);--veil:#1b142666;--halo:#1b142699;--panel:#1b1426;--ground:#1a1636}
+:root[data-time=day]{color-scheme:light;--fg:var(--ink);--on:var(--cream);--line:#a83248;--veil:#ffffff80;--halo:#ffffffa6;--panel:#fff4e4;--ground:#747c92}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--ground)}
+body{margin:0;color:var(--fg);font:17px/1.55 Heebo,Arial,sans-serif;overflow-x:clip}
+#sky,#sky i,#street{position:fixed;inset:0;width:100%;height:100vh;height:100lvh}
+#sky{z-index:-2}#sky i{display:block}
+#sky .d{background:linear-gradient(#7cc4ea,#b5def0 45%,#fbeccb 80%)}
+#sky .a{opacity:0;background:linear-gradient(#35264f,#7a4766 38%,#cf7a63 66%,#f0b184)}
+#sky .b{background:linear-gradient(#0f1130,#211d4c 45%,#43366e 78%)}
+#sky .sun,#sky .moon{inset:auto;left:9%;top:31%;width:var(--o);height:var(--o);--o:clamp(44px,5vw,66px);border-radius:50%}
+#sky .sun{background:#ffd23f;box-shadow:0 0 0 3px #1b1426,0 0 70px 26px #fff0a8;--o:clamp(50px,5.6vw,74px)}
+#sky .moon{background:radial-gradient(circle at 32% 36%,#e2d3b4 0 13%,transparent 14%),radial-gradient(circle at 64% 62%,#e2d3b4 0 18%,transparent 19%),radial-gradient(circle at 66% 26%,#e2d3b4 0 8%,transparent 9%),#fff4d8;box-shadow:0 0 0 3px #1b1426,0 0 70px 16px #fff4d855}
+#sky .w{opacity:0;background:linear-gradient(#5f7488,#8ea2b2 60%,#a9b8c2)}#sky .w.n{background:linear-gradient(#0c0e24,#23264a 60%,#343860)}
+#tools{position:fixed;z-index:4;bottom:14px;left:max(5vw,16px);display:flex;gap:10px;transition:opacity .25s}#tools.gone{opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+#tools button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--fg);background:var(--on);color:var(--fg);padding:0;cursor:pointer;display:grid;place-items:center}
+#tools [aria-pressed=true]{background:var(--lamp);color:var(--ink);border-color:var(--ink)}#snd .w,#snd[aria-pressed=true] .x{display:none}#snd[aria-pressed=true] .w{display:block}
+#inside{position:fixed;inset:0;z-index:5;padding:clamp(28px,4.5vh,70px) 20px 30px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;pointer-events:none}#inside[hidden],#iris[hidden]{display:none}
+#say{margin:0;font-weight:800;font-size:clamp(31px,6vw,56px);line-height:1.12;text-align:center;max-width:12em;text-wrap:balance;color:#fff;-webkit-text-stroke:9px #1b1426;paint-order:stroke fill;stroke-linejoin:round}#say.pop{animation:pop .28s ease-out}@keyframes pop{0%{transform:scale(.8)}60%{transform:scale(1.06)}}
+#inside .row{justify-content:center;pointer-events:auto}#inside .btn{background:#1b1426;color:#fff4e4;border-color:#fff4e4}#inside .main{background:#fff4e4;color:#1b1426}
+#iris{position:fixed;inset:0;z-index:6}
+main,nav{transition:opacity .3s}.in-shop main,.in-shop nav{opacity:0}.in-shop{overflow:hidden}.in-shop nav,.in-shop main *{pointer-events:none!important}
+#nameit{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}#biz{font:500 18px/1.2 Heebo,Arial,sans-serif;min-height:50px;flex:1 1 150px;max-width:260px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--fg);background:var(--on);color:var(--fg)}#biz::placeholder{color:inherit;opacity:.65}
+#tools svg{width:26px;height:26px}#time .m{display:none}[data-time=day] #time .m{display:block}[data-time=day] #time .s{display:none}
+@media(hover:hover){#tools button:hover{background:var(--fg);color:var(--on)}}
+#street{z-index:-1;display:block}
+main{position:relative}
+section{position:relative}
+.in{position:sticky;top:0;padding:clamp(76px,11vh,120px) max(5vw,20px) 0;height:100vh;height:100svh;pointer-events:none}
+.in>*{max-width:1180px;margin-inline:auto}.in a,.in button,.in input{pointer-events:auto}.in.off a,.in.off button,.in.off input{pointer-events:none}
+nav{position:absolute;z-index:3;inset:0 0 auto;display:flex;align-items:center;gap:22px;padding:14px max(5vw,20px)}
+nav b{font-weight:800;font-size:20px;margin-left:auto}
+nav a{color:inherit;text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+h1,h2{font-weight:800;line-height:1.08;margin:0 auto 12px;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5.4vw,56px)}h2{font-size:clamp(29px,4.4vw,46px)}
+h1,h2,.lead{text-shadow:0 1px 16px var(--halo)}
+.lead{font-size:clamp(17px,1.9vw,21px);line-height:1.5;margin:0 auto 18px}
+.lead span,h1 span,h2 span{display:block;max-width:30em}
+h1 span,h2 span{max-width:15em}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:500 17px/1.2 Heebo,Arial,sans-serif;min-height:50px;padding:13px 24px;border-radius:999px;border:1.5px solid var(--fg);background:var(--veil);color:var(--fg);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;justify-content:center}
+.btn.main{background:var(--fg);color:var(--on)}
+.btn:hover{background:var(--lamp);border-color:var(--lamp);color:var(--ink)}
+:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+[hidden]{display:none!important}
+.play::before{content:"";border-block:7px solid transparent;border-inline-end:12px solid;}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 28px}
+.steps li{border-top:2px solid var(--line);padding-top:10px;font-size:16px;line-height:1.45;text-shadow:0 1px 10px var(--halo)}
+.steps b{display:block;font-size:19px;line-height:1.3}.steps li{transition:opacity .35s,border-color .35s}.steps.go li:not(.on){opacity:.55;border-color:transparent}
+.panel{position:relative;background:var(--panel);padding:clamp(56px,8vw,110px) max(5vw,20px)}
+.panel>*{max-width:1180px;margin-inline:auto}
+.prices{list-style:none;padding:0;margin-block:28px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px clamp(24px,4vw,56px)}.prices li{border-top:3px solid var(--line);padding-top:16px}.prices h3{margin:0;font-size:20px}.prices p{margin:0;line-height:1.5}.prices .now{font-weight:800;font-size:clamp(38px,5vw,52px);line-height:1.2}.prices .then{font-weight:700;margin-bottom:8px}.fine{margin-block:0 72px}
+dl{margin:28px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 64px}
+dt{font-weight:800;font-size:21px;line-height:1.3;margin-bottom:6px;color:var(--line)}dd{margin:0;max-width:52ch}
+.mail{color:inherit;font-weight:800;font-size:clamp(19px,2.6vw,26px);direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;display:inline-block;margin-bottom:16px;text-underline-offset:8px;text-decoration-thickness:2px;text-shadow:0 1px 14px var(--halo)}
+dialog{border:0;padding:0;background:none;margin:auto;max-width:none;max-height:none}
+dialog::backdrop{background:#0d0a18e6}
+dialog video{display:block;height:min(82vh,calc(92vw*16/9));aspect-ratio:9/16;border-radius:18px;background:#000}
+dialog .btn{color:var(--cream);border-color:var(--cream);background:var(--ink);display:flex;margin:12px auto 0}
+#card{width:min(94vw,620px);max-height:94vh;max-height:94dvh;overflow:auto;border-radius:20px}
+.post{background:#fff4e4;color:#1b1426;border:3px solid #1b1426;border-radius:20px;padding:clamp(18px,4.5vw,34px);position:relative;color-scheme:light}
+.post h2{font-size:clamp(25px,5vw,34px);margin:0 0 2px;padding-left:92px;text-shadow:none;color:#1b1426}.post .to{margin:0 0 14px;padding-left:92px;font-size:15px;color:#5c4a60}.post .to span{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+#stamp{position:absolute;left:clamp(16px,4vw,30px);top:clamp(16px,4vw,28px);width:76px;height:88px;border:2px dashed #a83248;background:#ffd08a;border-radius:6px;transform:rotate(-4deg)}
+.post label{display:block;font-weight:800;font-size:17px;margin-top:12px}.post input{display:block;width:100%;margin-top:4px;min-height:48px;padding:8px 2px;border:0;border-bottom:2.5px solid #1b1426;border-radius:0;background:none;color:#1b1426;font:500 18px/1.3 Heebo,Arial,sans-serif}.post input::placeholder{color:#75627a;opacity:1}.post input:focus-visible{outline:none;border-color:#a83248;box-shadow:0 3px 0 #a83248}
+.post .row{margin-top:20px}.post .btn{margin:0;color:#1b1426;background:none;border-color:#1b1426}.post .btn.main{background:#1b1426;color:#fff4e4}.post .btn:hover{background:#ffd08a;color:#1b1426}
+#cardsay{margin:12px 0 0;font-size:15px;min-height:1.5em}
+.stills{display:none}
+.flat .stills{display:flex;gap:12px;overflow-x:auto;margin-top:16px}.flat .stills img{height:38vh;border-radius:12px}
+@media(max-width:760px){
+#sky .sun,#sky .moon{left:9%;top:38.5%}
+nav{gap:14px}nav a:last-child{display:none}
+.in{padding-top:70px}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin:14px 0 0}.steps li{font-size:14.5px;line-height:1.4;padding-top:7px}.steps b{font-size:17px}
+.btn{padding:12px 18px;font-size:16px}
+dl{grid-template-columns:minmax(0,1fr);gap:26px}}
+@media(max-height:640px){.in{padding-top:58px}h1{font-size:30px}h2{font-size:26px}.lead{font-size:16px;margin-bottom:10px}}
+</style></head><body>
+<script>{let t;try{t=localStorage.getItem('bobo-time')}catch{}document.documentElement.dataset.time=t||(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day')}</script>
+<div id="sky" aria-hidden="true"><i class="d"></i><i class="a"></i><i class="b"></i><canvas id="stars"></canvas><i class="sun"></i><i class="moon"></i><i class="w"></i></div>
+<canvas id="street" role="img" aria-label="רחוב מצויר, ובובו הולך בו לאורך החנויות"></canvas>
+<nav><b dir="ltr"><a href="./">Bobo Studio</a></b><a href="#work">סרטונים</a><a href="#how">איך זה עובד</a><a href="#contact">דברו איתנו</a></nav>
+<div id="tools"><button id="time" aria-label="מצב כהה"><svg class="s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="m" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.7 9.7 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg></button><button id="rain" aria-label="גשם" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 15a4.2 4.2 0 0 1-.4-8.4A5.6 5.6 0 0 1 17.3 8 3.6 3.6 0 0 1 17 15z" fill="currentColor"/><path d="M8 18.5l-.8 2.4M12.4 18.5l-.8 2.4M16.8 18.5l-.8 2.4"/></svg></button><button id="snd" aria-label="צלילים" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.4L12 18.6V5.4L7.4 9.5z" fill="currentColor"/><path class="w" d="M15.5 9a4.4 4.4 0 0 1 0 6M18 6.4a8 8 0 0 1 0 11.2"/><path class="x" d="M16 9.6l4.8 4.8M20.8 9.6L16 14.4"/></svg></button></div>
+<div id="inside" hidden role="dialog" aria-modal="true" aria-label="בתוך החנות"><p id="say" aria-live="polite"></p><div class="row"><button class="btn main" id="want">רוצה כזה לעסק שלי</button><button class="btn" id="exit">יציאה לרחוב</button><button class="btn" id="mute">בלי קול</button></div></div>
+<div id="iris" hidden aria-hidden="true"></div>
+<main>
+<section data-a="0" data-b="0" style="height:120vh"><div class="in"><h1><span id="ht">סרטוני אנימציה לעסקים שיש להם מה לספר</span></h1><p class="lead"><span id="hl">קצרים, בעברית, מוכנים לאינסטגרם, לטיקטוק וליוטיוב. בלי שתצטרכו להצטלם.</span></p><div class="row"><button class="btn main play" id="hv" data-v="dana">לצפות בסרטון</button><button class="btn main play" id="hm" data-in="mine" hidden>לראות את הסרטון שלכם</button><a class="btn" id="hb" href="#contact">לקבל רעיון לעסק</a></div></div></section>
+<section data-a="7.4" data-b="7.4" style="height:130vh"><div class="in"><h2><span>יש לכם פיצרייה?</span></h2><p class="lead"><span>הריח יוצא לרחוב, תופס את בובו ביד ומעיף אותו ישר אליכם לדלת.</span></p><button class="btn main" data-in="pizza" aria-label="להיכנס אל הפיצרייה">להיכנס פנימה</button></div></section>
+<section data-a="13.2" data-b="13.2" style="height:130vh"><div class="in"><h2><span>מוסך?</span></h2><p class="lead"><span>מכונית זקנה ומשתעלת מגיעה אליכם כמו סבא לרופא. היא יוצאת, וכל החדשות מסתובבות אחריה.</span></p><button class="btn main" data-in="garage" aria-label="להיכנס אל המוסך">להיכנס פנימה</button></div></section>
+<section data-a="19" data-b="19" style="height:130vh"><div class="in"><h2><span>מספרה?</span></h2><p class="lead"><span>שתי שערות על הראש, ובובו מבקש "משהו חדש". לכל עסק יש סיפור כזה, ואנחנו מוצאים אותו.</span></p><button class="btn main" data-in="barber" aria-label="להיכנס אל המספרה">להיכנס פנימה</button></div></section>
+<section id="shop" data-a="23.4" data-b="23.4" style="height:150vh"><div class="in"><h2><span id="sh">החנות הזאת מחכה לכם</span></h2><p class="lead"><span id="sp">כתבו את שם העסק, ובובו ידליק את השלט.</span></p><form id="nameit"><input id="biz" maxlength="24" autocomplete="organization" enterkeyhint="done" placeholder="שם העסק" aria-label="שם העסק"><button class="btn main">להדליק</button></form><div class="row" id="made" hidden><button class="btn main play" data-in="mine">לראות את הסרטון שלכם</button><button class="btn" id="link">העתקת קישור</button></div></div></section>
+<section id="work" data-a="28.6" data-b="34.6" style="height:320vh"><div class="in"><h2><span id="vt">פיצה בובו</span></h2><p class="lead"><span id="vd">פרסומת לדוגמה, לעסק שהמצאנו.</span></p><div class="row"><button class="btn main play" id="vb" data-v="pizza">לצפות עם קול</button></div><div class="stills"><img src="pizza.jpg" alt="פיצה בובו"><img src="swap.jpg" alt="החליפו לו את הבן אדם"><img src="emu.jpg" alt="המדינה שנלחמה בציפורים"></div></div></section>
+<section id="how" data-a="42.6" data-b="42.6" style="height:150vh"><div class="in"><h2><span>אתם מספרים, אנחנו מציירים</span></h2><ol class="steps"><li><b>מספרים לנו</b>כמה שורות על העסק, במייל.</li><li><b>מאשרים תסריט</b>קוראים ומתקנים לפני שמציירים.</li><li><b>אנחנו מכינים</b>אנימציה, קריינות, כתוביות וסאונד.</li><li><b>מעלים</b>קובץ לאורך, מוכן לכל הרשתות.</li></ol></div></section>
+<div class="panel"><h2 id="price">הנחת השקה</h2><ul class="prices">
+<li><h3>סרטון היכרות</h3><p class="now">250 ₪</p><p class="then">אחרי ההשקה: 390 ₪</p><p>ל-3 העסקים הראשונים, בתמורה לרשות להציג את הסרטון.</p></li>
+<li><h3>סרטון אחד</h3><p class="now">450 ₪</p><p class="then">אחרי ההשקה: 690 ₪</p><p>עד 30 שניות: תסריט, קריינות, אנימציה, כתוביות וסבב תיקונים.</p></li>
+<li><h3>חודש של סרטונים</h3><p class="now">1,500 ₪</p><p class="then">אחרי ההשקה: 2,200 ₪</p><p>4 סרטונים, אחד בכל שבוע.</p></li></ul>
+<p class="fine">המחירים עשויים להשתנות בעתיד. המחיר שסיכמנו איתכם לפני שהתחלנו לא ישתנה.</p><h2>מה חשוב לדעת</h2><dl>
+<div><dt>כמה זה עולה?</dt><dd>סרטון אחד עולה 450 ₪ בתקופת ההשקה. צריכים משהו אחר? כתבו לנו, ותקבלו מחיר ברור לפני שמתחילים.</dd></div>
+<div><dt>צריך להצטלם או להקליט?</dt><dd>לא. הדמויות משחקות והקריין מדבר. אם יש לכם לוגו, נשלב אותו.</dd></div>
+<div><dt>הסרטון יביא לי לקוחות?</dt><dd>אי אפשר להבטיח צפיות או מכירות. אפשר להכין סרטון שקל לזכור ושכיף לשלוח הלאה.</dd></div>
+<div><dt>אתם משתמשים ב-AI?</dt><dd>כן. הקריינות נוצרת בעזרת AI, וגם בהכנת הסרטונים אנחנו נעזרים בו.</dd></div></dl></div>
+<section id="contact" data-a="52.6" data-b="52.6" style="height:100vh;height:100svh"><div class="in"><h2><span>ספרו לבובו על העסק שלכם</span></h2><p class="lead"><span>שלוש שורות על גלויה, ונחזור אליכם עם רעיון לסרטון.</span></p><div class="row"><button class="btn main" id="write">לכתוב לבובו</button><a class="btn" href="https://www.instagram.com/bicy.o">אינסטגרם</a></div><p style="margin:18px auto 0"><a class="mail" href="mailto:bobo.studio.il@gmail.com">bobo.studio.il@gmail.com</a></p></div></section>
+</main>
+<dialog id="card" aria-labelledby="ch"><form class="post" id="post"><canvas id="stamp" width="152" height="176" aria-hidden="true"></canvas><h2 id="ch">היי בובו!</h2><p class="to">אל: <span id="addr">bobo.studio.il@gmail.com</span></p>
+<label>קוראים לעסק שלי<input id="c1" maxlength="40" autocomplete="organization" placeholder="הקפה של דנה"></label><label>אנחנו<input id="c2" maxlength="90" autocomplete="off" placeholder="בית קפה קטן בחיפה"></label><label>מה שכולם זוכרים אצלנו<input id="c3" maxlength="140" autocomplete="off" placeholder="הקפה חזק, והחתול ישן על הדלפק"></label>
+<div class="row"><a class="btn main" id="send" href="mailto:bobo.studio.il@gmail.com">לפתוח במייל</a><button type="button" class="btn" id="copy">העתקת ההודעה</button><button type="button" class="btn" id="shut">סגירה</button></div><p id="cardsay" role="status">אפשר גם להעתיק ולשלוח לנו באינסטגרם.</p></form></dialog>
+<dialog id="dlg" aria-label="סרטון"><video id="big" controls playsinline preload="none"></video><button class="btn" id="close">סגירה</button></dialog>
+<script src="three.min.js?v=3"></script><script src="bobo.js?v=3"></script><script src="screens.js?v=3"></script><script src="film.js?v=3"></script><script src="rooms.js?v=3"></script><script src="sound.js?v=3"></script><script src="street.js?v=3"></script>
+<script>{
+const $=i=>document.getElementById(i),dlg=$('dlg'),big=$('big');
+const V={dana:['הקפה של דנה','סיפור לדוגמה, לעסק שהמצאנו.'],pizza:['פיצה בובו','פרסומת לדוגמה, לעסק שהמצאנו.'],swap:['החליפו לו את הבן אדם','סיפור אמיתי על ניסוי, מהערוץ של בובו.'],emu:['המדינה שנלחמה בציפורים','סיפור אמיתי מההיסטוריה, מהערוץ של בובו.']};
+const open=k=>{big.src=k+'.mp4';big.poster=k+'.jpg';dlg.showModal();big.play().catch(()=>{})};
+document.querySelectorAll('[data-v]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.v)));
+$('close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>e.target===dlg&&dlg.close());dlg.addEventListener('close',()=>big.pause());
+// the postcard: three answers become a ready message
+const card=$('card'),MAIL='bobo.studio.il@gmail.com',letter=()=>{const [a,b,c]=['c1','c2','c3'].map(i=>$(i).value.trim());return['היי בובו!',a&&'קוראים לעסק שלי '+a+'.',b&&'אנחנו '+b+'.',c&&'מה שכולם זוכרים אצלנו: '+c+'.','אשמח לקבל רעיון לסרטון.'].filter(Boolean).join('\n')},fold=()=>{$('send').href='mailto:'+MAIL+'?subject='+encodeURIComponent('רעיון לסרטון'+($('c1').value.trim()?': '+$('c1').value.trim():''))+'&body='+encodeURIComponent(letter())};
+const write=()=>{if(!$('c1').value&&$('biz').value)$('c1').value=$('biz').value.trim();fold();const q=$('stamp').getContext('2d');q.clearRect(0,0,152,176);try{const o=document.createElement('canvas');o.width=512;o.height=768;drawBobo(o.getContext('2d'),{keys:[[-9e9,'cheer']],mood:'happy',frame:9,color:'#3f72c8',look:[-6,0]});q.drawImage(o,40,20,432,500,0,0,152,176)}catch{}card.showModal()};
+$('write').addEventListener('click',write);$('post').addEventListener('input',fold);$('post').addEventListener('submit',e=>{e.preventDefault();$('send').click()});$('shut').addEventListener('click',()=>card.close());card.addEventListener('click',e=>e.target===card&&card.close());
+$('send').addEventListener('click',()=>{$('cardsay').textContent='המייל לא נפתח? העתיקו את ההודעה ושלחו אל '+MAIL});
+$('copy').addEventListener('click',async()=>{const m=letter();try{await navigator.clipboard.writeText(m);$('cardsay').textContent='ההודעה הועתקה. שלחו אותה אל '+MAIL+' או באינסטגרם.'}catch{const p=$('cardsay');p.style.whiteSpace='pre-line';p.textContent=m;const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r)}});
+const secs=[...document.querySelectorAll('section')],sky=q=>document.querySelector('#sky .'+q),st=$('stars'),root=document.documentElement;let cur='pizza',vw=0;
+// time of day: 0 is noon, .5 is sunset, 1 is night
+const goal=()=>root.dataset.time==='day'?0:1,ez=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};let T=goal(),up=0;
+const paint=()=>{sky('a').style.opacity=ez(T*2.2);sky('b').style.opacity=st.style.opacity=ez(T*2-1);const h=innerHeight*.5;sky('sun').style.transform=`translateY(${ez(T*1.7)*h-up}px)`;sky('moon').style.transform=`translateY(${ez((1-T)*1.7)*h-up}px)`;sky('sun').style.visibility=T>.62?'hidden':'';sky('moon').style.visibility=T<.38?'hidden':''};
+// the sun and moon rise a little where the text leaves room for them
+const room=s=>{const m=innerWidth<760,a=m?.1:.07,b=m?.245:.07;return innerHeight*(s<7.4?(shop&&m&&$('hb').hash==='#shop'?0:b)*(1-s/7.4)+a*s/7.4:s<34.6?a-(m?.08:0)*Math.max(0,1-Math.abs(s-23.4)/3):s<42.6?a*(42.6-s)/8:a*Math.min(1,(s-42.6)/10))};
+// words fade in once they reach the sky, so they never sit on top of the shops
+const ins=[...document.querySelectorAll('.in')],box=document.querySelector(".panel"),fade=()=>{const q=box.getBoundingClientRect();$("tools").classList.toggle("gone",!$("inside").hidden||(q.top<innerHeight-20&&q.bottom>innerHeight-70));for(const e of ins){const y=e.getBoundingClientRect().top/innerHeight,o=e.contains(document.activeElement)&&document.activeElement.id==="biz"?"1.00":Math.min(1,Math.max(0,1.15-y*4.5)).toFixed(2);if(e.dataset.o!==o){e.dataset.o=o;e.style.opacity=o;e.classList.toggle('off',o<.4)}}};
+const name=()=>{$('time').setAttribute('aria-label',goal()?'מצב בהיר':'מצב כהה')};name();paint();
+$('time').addEventListener('click',()=>{const v=goal()?'day':'night';root.dataset.time=v;try{localStorage.setItem('bobo-time',v)}catch{}name();if(document.body.classList.contains('flat')){T=goal();paint()}});
+const spot=()=>{const y=scrollY,h=innerHeight;let p=null;for(const e of secs){const t=e.offsetTop,b=t+e.offsetHeight-h,A=+e.dataset.a,B=+e.dataset.b;if(y<t){if(!p)return A;const u=(y-p.b)/(t-p.b||1),q=u*u*(3-2*u);return p.B+(A-p.B)*q}if(y<=b)return A+(B-A)*(y-t)/(b-t||1);p={b,B}}return p.B};
+const label=s=>{const k=s<30.1?'pizza':s<33.1?'swap':'emu';if(k!==cur){cur=k;$('vt').textContent=V[k][0];$('vd').textContent=V[k][1];$('vb').dataset.v=k}};
+const stars=()=>{const w=st.width=innerWidth,h=st.height=innerHeight,c=st.getContext('2d');c.fillStyle='#fff4e4';for(let i=0;i<110;i++){const a=Math.sin(i*12.9)*43758.5,b=Math.sin(i*78.2)*12543.1;c.globalAlpha=.25+(i%5)*.15;c.beginPath();c.arc((a-Math.floor(a))*w,(b-Math.floor(b))*h*.6,.6+(i%3)*.4,0,7);c.fill()}};
+const boot=async()=>{try{await Promise.race([Promise.all([document.fonts.load('800 40px Heebo','א'),document.fonts.load('800 40px Heebo','B')]),new Promise(r=>setTimeout(r,2500))])}catch{}
+const snd=Sound();let S;try{S=Street($('street'),{step:snd.step,hop:snd.hop,fx:snd.fx})}catch(e){console.error(e);document.body.classList.add('flat');return}
+S.time(T);
+const fit=()=>{if(innerWidth===vw&&!S.first&&matchMedia('(pointer:coarse)').matches)return;vw=innerWidth;stars();paint();S.size()};
+$('rain').addEventListener('click',e=>{const v=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',v);S.rain(v)});
+let woke=false,wokeAt=-9e9,off1=false;try{off1=localStorage.getItem('bobo-sound')==='off'}catch{}const keep=()=>{off1=!snd.on;try{localStorage.setItem('bobo-sound',snd.on?'on':'off')}catch{}};const sound=v=>{try{if(snd.on!==v)snd.toggle()}catch(x){console.error(x)}$('snd').setAttribute('aria-pressed',snd.on&&(snd.live||woke));$('mute').textContent=snd.on?'בלי קול':'עם קול'};$('snd').addEventListener('click',()=>{if(performance.now()-wokeAt<700)return;sound(!snd.on);keep()});$('mute').addEventListener('click',()=>{sound(!snd.on);keep();said=''});
+// sound starts by itself: at once where the browser allows it, otherwise on the first touch
+const hello=async()=>{if(off1||woke&&snd.live)return;const first=!woke;if(!snd.on)sound(true);const touch=performance.now();if(await snd.wake()&&first&&!woke){woke=true;wokeAt=touch;sound(true);if(!S.inside&&!busy){snd.bell();snd.say('w0')}}};
+for(const e of['pointerup','touchend','click','keydown'])addEventListener(e,hello,{capture:true,passive:true});document.addEventListener('visibilitychange',()=>snd.nap(document.hidden));snd.load();hello();
+// going into a shop: the camera moves to the door, a circle closes, and opens again inside
+const iris=(from,to,ms)=>new Promise(ok=>{const el=$('iris'),max=Math.hypot(innerWidth,innerHeight)*.6,t1=performance.now();el.hidden=false;if(S.still)ms=1;const run=t=>{const q=Math.min(1,Math.max(0,(t-t1)/ms)),e=q*q*(3-2*q),r=max*(from+(to-from)*e);el.style.background=`radial-gradient(circle at 50% 56%,transparent ${r}px,#1b1426 ${r+1.5}px)`;if(q<1)requestAnimationFrame(run);else{if(to)el.hidden=true;ok()}};requestAnimationFrame(run)});
+let stp=-1,busy=false,back=null,said='';
+let closing=false;const enter=async k=>{if(busy||S.inside)return;busy=true;back=document.activeElement;root.classList.add('in-shop');document.querySelector('main').inert=true;document.querySelector('nav').inert=true;S.approach(k);snd.bell();if(!S.still)await new Promise(r=>setTimeout(r,380));await iris(1,0,420);S.open(k);said='';$('inside').hidden=false;$('exit').focus({preventScroll:true});await iris(0,1,520);busy=false};
+const leave=async to=>{if(busy||!S.inside)return;busy=closing=true;snd.hush();await iris(1,0,380);S.close();closing=false;$('inside').hidden=true;root.classList.remove('in-shop');document.querySelector('main').inert=false;document.querySelector('nav').inert=false;if(to)$(to).scrollIntoView();else if(back)back.focus({preventScroll:true});if(to){S.set(spot(),off());S.jump()}await iris(0,1,520);busy=false};
+$('exit').addEventListener('click',()=>leave());$('want').addEventListener('click',async()=>{await leave('contact');write()});addEventListener('keydown',e=>{if(e.key==='Escape')leave();if(e.key==='Tab'&&!$('inside').hidden){e.preventDefault();const r=[$('want'),$('exit'),$('mute')];r[(r.indexOf(document.activeElement)+(e.shiftKey?2:1))%3].focus()}});
+document.querySelectorAll('[data-in]').forEach(b=>b.addEventListener('click',()=>enter(b.dataset.in)));
+// the shop with the visitor's own name; the name travels in the link as letters and digits only
+const HOME=location.href.split('#')[0],clean=v=>[...v.replace(/[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g,'').replace(/\s+/g,' ').trim()].slice(0,24).join('');
+const pack=v=>'shop-'+[...v].map(c=>c.codePointAt(0).toString(36)).join('-'),unpack=h=>{const m=/^#shop-([0-9a-z]{1,4}(?:-[0-9a-z]{1,4}){0,23})$/.exec(h);if(!m)return'';try{return clean(String.fromCodePoint(...m[1].split('-').map(x=>parseInt(x,36))))}catch{return''}};
+let shop='';const setShop=v=>{shop=v;S.name(v);$('sh').textContent=v?v+', השלט שלכם דולק':'החנות הזאת מחכה לכם';$('sp').textContent=v?'והכנו סיפור קצר, עם השם שלכם על השלט.':'כתבו את שם העסק, ובובו ידליק את השלט.';$('made').hidden=!v;$('link').textContent='העתקת קישור';if(v)snd.zap()};
+$('biz').addEventListener('input',()=>{const v=clean($('biz').value);if(v!==shop)setShop(v)});$('nameit').addEventListener('submit',e=>{e.preventDefault();setShop(clean($('biz').value));$('biz').blur()});
+$('link').addEventListener('click',async e=>{const b=e.currentTarget,u=HOME+'#'+pack(shop);try{await navigator.clipboard.writeText(u);b.textContent='הקישור הועתק'}catch{b.textContent=u;b.style.userSelect='text';b.style.overflowWrap='anywhere'}});
+const greet=()=>{const v=unpack(location.hash);if(!v)return;$('biz').value=v;setShop(v);$('ht').textContent=v+', שמרנו לכם חנות ברחוב של בובו';$('hl').textContent='אנחנו עושים סרטוני אנימציה קצרים לעסקים. בואו לראות איפה אתם.';$('hv').hidden=true;$('hm').hidden=false;$('hb').textContent='לחנות שלכם';$('hb').href='#shop'};greet();addEventListener('hashchange',greet);
+const off=()=>innerWidth<760?1.05:1.75;
+fit();S.set(spot(),off());S.jump();addEventListener('resize',fit);
+// the phone keyboard resizes the page: stay at the shop while it opens and closes
+{const at=()=>scrollTo({top:$('shop').offsetTop+20,behavior:'instant'});let until=0;$('biz').addEventListener('blur',()=>{until=performance.now()+1200});addEventListener('resize',()=>{if(document.activeElement===$('biz')||performance.now()<until)at()})}
+document.querySelector('main').addEventListener('click',e=>{if(e.target.closest('a,button,dialog,.panel'))return;const r=$('street').getBoundingClientRect(),k=S.hit((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);if(k&&k.startsWith('in-'))enter(k.slice(3));else if(k)open(k)});
+let t0=performance.now(),lt=t0,n=0;const tick=t=>{requestAnimationFrame(tick);const dt=Math.min(.05,(t-lt)/1000);lt=t;if(document.hidden||dlg.open||card.open)return;const v=spot();S.set(v,off());label(v);fade();const g=goal(),r=Math.round(room(S.s));if(T!==g||r!==up){up=r;T=S.still?g:g>T?Math.min(g,T+dt/2.2):Math.max(g,T-dt/2.2);S.time(T);paint()}const W=sky('w');W.style.opacity=S.wet*.82;W.classList.toggle('n',T>.6);snd.tick({T,R:S.wet,room:S.inside});if(v>36&&v<49&&S.step!==stp){stp=S.step;const l=document.querySelector('.steps');l.classList.add('go');[...l.children].forEach((e,i)=>e.classList.toggle('on',i===stp))}if(S.inside){const x=S.says();if(x!==said&&!closing){said=x;snd.say(S.line());const p=$('say');p.textContent=x;p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop')}}if(S.still&&!S.inside){S.jump();if(!S.dirty)return}S.frame(S.still&&!S.inside?60:Math.floor((t-t0)*.03),dt)};requestAnimationFrame(tick)};
+boot()}</script>
+</body></html>
